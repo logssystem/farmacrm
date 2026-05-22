@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg:      #f0f7f4;
+  --bg2:     #e4f2ec;
+  --surface: #ffffff;
+  --surface2:#f7faf8;
+  --border:  #c8dfd4;
+  --border2: #a8c8ba;
+  --text:    #0d2018;
+  --text2:   #3a5a48;
+  --text3:   #7a9a88;
+  --green:   #1a8a58;
+  --green2:  #14704a;
+  --greenl:  #d0f0e4;
+  --accent:  #0fa868;
+  --accentl: #e8faf3;
+  --red:     #c0392b;
+  --redl:    #fdecea;
+  --amber:   #d97706;
+  --amberl:  #fef3c7;
+  --blue:    #2563eb;
+  --bluel:   #eff6ff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 4px; }
+
+input, select, textarea {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  padding: 9px 12px;
+  color: var(--text);
+  outline: none;
+  width: 100%;
+  transition: border-color .2s;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(15,168,104,.12);
+}
+input::placeholder, textarea::placeholder { color: var(--text3); }
+button { cursor: pointer; font-family: 'Plus Jakarta Sans', sans-serif; }
+.mono { font-family: 'Fira Code', monospace; }
